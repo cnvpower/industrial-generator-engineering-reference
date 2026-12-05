@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.0",
+  "maintainer": {
+    "organization": "Chongqing Zhongsheng Generator Equipment Co., Ltd.",
+    "brand": "CNV POWER",
+    "website": "https://www.cnvpower.com/",
+    "nigeriaLocalEntity": "POLKINS GENERATOR SET NIGERIA LIMITED",
+    "nigeriaAddress": "Off Lagos–Ibadan Expressway, beside AA RANO Trailer Park, before the NNPC Filling Station, Ogere, Ikenne Local Government Area, Ogun State, Nigeria."
+  },
+  "referenceNote": "Verify destination utility voltage, frequency, earthing code (TN-S/TT), and transformer interface before finalizing generator specifications.",
+  "regions": [
+    {
+      "region": "Nigeria & West Africa",
+      "frequencyHz": 50,
+      "engineSpeedRpm": 1500,
+      "commonThreePhaseLV": ["400/230V", "415/240V"],
+      "commonMV": ["11kV", "33kV step-up"],
+      "climateEngineeringFocus": "Tropical high-ambient 45–50 °C radiator cores, dual fuel-water separation, prime duty (PRP) sizing"
+    },
+    {
+      "region": "Russia & CIS",
+      "frequencyHz": 50,
+      "engineSpeedRpm": 1500,
+      "commonThreePhaseLV": ["400/230V"],
+      "commonMV": ["6.3kV", "10.5kV"],
+      "climateEngineeringFocus": "Sub-zero arctic containers, jacket-water and oil-sump preheaters, winter air recirculation louvers, mobile trailer stations, large gas paralleling"
+    },
+    {
+      "region": "Middle East (GCC)",
+      "frequencyHz": [50, 60],
+      "engineSpeedRpm": [1500, 1800],
+      "commonThreePhaseLV": ["400/230V (50 Hz)", "380/220V (Saudi 60 Hz)", "400/230V (60 Hz)"],
+      "commonMV": ["11kV", "13.8kV"],
+      "climateEngineeringFocus": "50 °C desert ambient derating, sand-trap intake louvers, heavy-duty two-stage air filtration"
+    },
+    {
+      "region": "Southeast & South Asia",
+      "frequencyHz": [50, 60],
+      "engineSpeedRpm": [1500, 1800],
+      "commonThreePhaseLV": ["400/230V (50 Hz)", "415/240V (50 Hz)", "220/127V & 440/254V (Philippines 60 Hz)"],
+      "commonMV": ["6.6kV", "11kV"],
+      "climateEngineeringFocus": "High-humidity anti-corrosion coastal coating, compact urban sound-attenuated canopies"
+    },
+    {
+      "region": "Latin America",
+      "frequencyHz": [60, 50],
+      "engineSpeedRpm": [1800, 1500],
+      "commonThreePhaseLV": ["220/127V (60 Hz)", "440/254V (60 Hz)", "480/277V (60 Hz)", "380/220V (50 Hz)"],
+      "commonMV": ["4.16kV", "13.8kV"],
+      "climateEngineeringFocus": "1800 rpm 60 Hz engine ratings and high-altitude Andean mine derating (>1,500–4,000 m)"
+    }
+  ],
+  "interactiveTools": {
+    "fuelConsumptionChart": "https://www.cnvpower.com/guides/diesel-generator-fuel-consumption-chart/",
+    "altitudeTempDerating": "https://www.cnvpower.com/guides/generator-altitude-temperature-derating/",
+    "dieselCatalog448Models": "https://www.cnvpower.com/products/diesel-catalog/",
+    "yuchai2026TechAndParts": "https://www.cnvpower.com/yuchai-technical-center/",
+    "qualityAndFatTesting": "https://www.cnvpower.com/quality-certifications.html"
+  }
+}
