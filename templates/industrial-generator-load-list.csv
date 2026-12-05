@@ -1,0 +1,7 @@
+Item_No,Equipment_Name,Quantity,Rated_Running_kW_Each,Power_Factor,Starting_Method,Starting_Multiplier,Simultaneous_Running_Flag,Duty_Type,Notes
+1,Main Air Compressor,1,75,0.85,Soft Starter,3.0,Yes,PRP,Confirm motor starting sequence before ATS transfer
+2,Extrusion / Production Line Motor,2,55,0.85,VFD,1.5,Yes,PRP,Specify 2/3 winding pitch + PMG alternator for VFD harmonics
+3,Chiller / Industrial HVAC,1,90,0.85,Star-Delta,2.5,Yes,PRP,Stagger compressor restart timers by 10-15 seconds
+4,Borehole / Process Water Pump,2,22,0.80,DOL,6.0,Yes,PRP,High DOL starting surge - verify transient voltage dip
+5,Plant Lighting & Office HVAC,1,35,0.90,Resistive / Split,1.1,Yes,PRP,Check low-load night shift kW to prevent <40% wet stacking
+6,Critical Controls / Server UPS,1,15,0.95,Online UPS,1.1,Yes,PRP,Online UPS bridges ATS transfer window for zero-break power
