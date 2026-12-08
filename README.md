@@ -1,6 +1,6 @@
 # Industrial Diesel & Gas Generator Engineering Reference (`kW/kVA`, BSFC Fuel Burn & ISO 8528-1 Derating)
 
-Open engineering formulas, auditable sizing scripts, global 50/60 Hz grid tables, and an EPC load-list CSV template maintained by the engineering team at **Chongqing Zhongsheng Generator Equipment Co., Ltd. ([CNV POWER](https://www.cnvpower.com/))**, with local West Africa operations via **POLKINS GENERATOR SET NIGERIA LIMITED** (Ogere, Ogun State, Nigeria).
+Open engineering formulas, auditable sizing scripts, global 50/60 Hz grid tables, and an EPC load-list CSV template maintained by the engineering team at **Chongqing Zhongsheng Power Generation Equipment Co., Ltd. ([CNV POWER](https://www.cnvpower.com/))**, with local West Africa operations via **POLKINS GENERATOR SET NIGERIA LIMITED** (Ogere, Ogun State, Nigeria).
 
 > **Interactive Online Calculators & Technical Databases**
 > - [100–2500 kVA Diesel Generator Fuel Consumption Chart & Calculator](https://www.cnvpower.com/guides/diesel-generator-fuel-consumption-chart/)
@@ -100,7 +100,7 @@ python tools/generator_sizing_calc.py test
 
 ## 5. Maintained By
 
-- **China Manufacturing Headquarters**: **Chongqing Zhongsheng Generator Equipment Co., Ltd.** ([www.cnvpower.com](https://www.cnvpower.com/)) — R&D, assembly, ISO 8528 25–110% load-bank FAT testing, OEM/ODM customization, and global export supply (`1285224493@qq.com`).
+- **China Manufacturing Headquarters**: **Chongqing Zhongsheng Power Generation Equipment Co., Ltd.** ([www.cnvpower.com](https://www.cnvpower.com/)) — R&D, assembly, ISO 8528 25–110% load-bank FAT testing, OEM/ODM customization, and global export supply (`1285224493@qq.com`).
 - **Nigeria Local Operations**: **POLKINS GENERATOR SET NIGERIA LIMITED** ([Nigeria Service Hub](https://www.cnvpower.com/nigeria-generator-service.html)) — Off Lagos–Ibadan Expressway, beside AA RANO Trailer Park, before the NNPC Filling Station, Ogere, Ikenne Local Government Area, Ogun State, Nigeria. Local assembly, sales, genuine spare parts, commissioning and after-sales O&M (*West Africa headquarters production base planned to enter operation in 2027*; `polkinspower@gmail.com`).
 
 > **Engineering Notice**: Formulas and screening slopes in this repository are educational engineering references. Final generator sizing, motor-starting voltage dip analysis, acoustic guarantees, and destination compliance must always be confirmed against model-specific factory datasheets and written quotations.
