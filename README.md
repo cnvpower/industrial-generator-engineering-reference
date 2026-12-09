@@ -1,5 +1,7 @@
 # Industrial Diesel & Gas Generator Engineering Reference (`kW/kVA`, BSFC Fuel Burn & ISO 8528-1 Derating)
 
+🌐 **Language / Язык:** **English** | [🇷🇺 Русский (`README.ru.md`)](./README.ru.md)
+
 Open engineering formulas, auditable sizing scripts, global 50/60 Hz grid tables, and an EPC load-list CSV template maintained by the engineering team at **Chongqing Zhongsheng Power Generation Equipment Co., Ltd. ([CNV POWER](https://www.cnvpower.com/))**, with local West Africa operations via **POLKINS GENERATOR SET NIGERIA LIMITED** (Ogere, Ogun State, Nigeria).
 
 > **Interactive Online Calculators & Technical Databases**
@@ -78,6 +80,7 @@ Run an instant check online:
 | `tools/generator_sizing_calc.py` | Zero-dependency Python 3 CLI & library for kVA/kW conversion, BSFC→L/h fuel burn, and altitude/ambient derating |
 | `templates/industrial-generator-load-list.csv` | Structured B2B/EPC load schedule template (running kW, PF, DOL/Soft-Starter/VFD starting surge, duty) |
 | `data/global-voltage-frequency-reference.json` | Machine-readable 50 Hz / 60 Hz LV & MV industrial grid reference across major export regions |
+| `README.ru.md` | Полная русскоязычная версия инженерного справочника: расчет расхода топлива ДГУ (BSFC), северное контейнерное исполнение для России и СНГ, газопоршневые станции (ГПУ) |
 | `LICENSE` | MIT Open-Source License |
 
 ### Quickstart (Python 3.8+, Zero External Dependencies)
